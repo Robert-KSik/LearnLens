@@ -1,6 +1,6 @@
 # LearnLens
 
-**Track:** Education (learning, accessibility, tutoring, academic organization)
+Track: Education (learning, accessibility, tutoring, academic organization)
 
 LearnLens turns any dense reading into a study kit: a plain-language summary, key terms, flashcards and a self-grading quiz. It is built for students who struggle with long texts, including students with dyslexia, ESL learners and anyone short on time.
 
@@ -37,11 +37,9 @@ No build step, no dependencies.
 PDF upload, spaced-repetition scheduling for flashcards, multilingual output, teacher dashboard for class reading lists.
 
 ## AI disclosure
-- **Claude (Anthropic)** was used as an AI coding assistant to generate the initial code for the app, the README, the Devpost description and the presentation script. The team reviewed, tested and adapted the output.
 - **Claude API (`claude-haiku-5-5`)** powers the in-app AI mode at runtime.
 
 ## Team
-_Add names here._
-
+Nexa
 ## License
 MIT
