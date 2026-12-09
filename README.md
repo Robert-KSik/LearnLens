@@ -1,4 +1,4 @@
-# LearnLens
+# LearnLens built by Sitt Paing Nay Lwin
 
 Track: Education (learning, accessibility, tutoring, academic organization)
 
