@@ -39,7 +39,7 @@ PDF upload, spaced-repetition scheduling for flashcards, multilingual output, te
 ## AI disclosure
 - **Claude API (`claude-haiku-5-5`)** powers the in-app AI mode at runtime.
 
-## Team
-Nexa
+## Developer 
+Sitt Paing Nay Lwin
 ## License
 MIT
