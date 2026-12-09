@@ -36,6 +36,6 @@ html, css, javascript, claude-api, web-speech-api
 - **Claude API (`claude-haiku-5-5`)** powers the AI mode inside the working project.
 
 ## Try it / links
-- Code repository: _paste your GitHub link here_
+- Code repository:https://github.com/Robert-KSik/LearnLens
 - Live demo:https://helpful-sorbet-25eecf.netlify.app
 - Demo video: _paste your video link here_
